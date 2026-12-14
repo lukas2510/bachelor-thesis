@@ -1,3 +1,5 @@
+> **Moved to [docker-admission-control](https://github.com/lukas2510/docker-admission-control).** This repository is archived.
+
 # Admission Control for Industrial Edge
 
 Bachelor's thesis *"Admission Control for Industrial Edge"* by Lukas Häußler, written at the Chair of Software & Systems Engineering (TUM) in collaboration with Siemens AG.
